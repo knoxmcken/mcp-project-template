@@ -22,6 +22,8 @@ npm run dev
 npm test
 ```
 
+> 💡 **New to this template?** Check out our detailed [Quick Start Guide](./docs/quick-start.md) for step-by-step instructions!
+
 ## 📋 Table of Contents
 
 - [Overview](#overview)
